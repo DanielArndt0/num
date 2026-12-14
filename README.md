@@ -1,3 +1,9 @@
+> [!WARNING]
+> **Archived repository**
+>
+> This repository has been archived and is retained for historical reference only. Active development has moved to [ccl-libs/num](https://github.com/ccl-libs/num). Please use the organization repository for current development and updates.
+>
+<!-- mcc-archive-notice -->
 # Num
 
 A lightweight, header-only numeric wrapper for C++11 and later.
